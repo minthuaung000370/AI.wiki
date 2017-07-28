@@ -37,7 +37,7 @@ Breadth-First-Search(Graph, root):
                 Q.enqueue(n) 
 
 ပိုျပီး ရွင္းလင္းေအာင္လို႕ ေအာက္ပါပံုနဲ႕ ထပ္ျပီး ရွင္းပါမယ္။
-![BSF](https://www.google.ru/search?q=breadth+first+search&newwindow=1&client=ubuntu&channel=fs&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjL98uBp6vVAhXJYpoKHRaRBXAQ_AUICygC&biw=1375&bih=805#imgrc=w1FMgqhd3ej7ZM:)
+[Fig. BSF](https://en.wikipedia.org/wiki/File:Animated_BFS.gif#/media/File:Animated_BFS.gif)
 ဒီပံုမွာ a က ေန h ကုိ ေရာက္ေအာင္သြားခ်င္တာျဖစ္တယ္။ start node ကေန စတင္လိုက္ပါတယ္။ ေနာက္ျပီး သူ႕မွာ neighbouring nodes ရွိမရွိရွာပါတယ္။ b နဲ႕ C ဆိုတဲ့ negihbouring nodes ေတြကို ေတြ႕ပါတယ္။ ဒီ nodes ေတြက အေျဖ ဟုတ္မဟုတ္ကို အရင္စစ္ပါတယ္။ မဟုတ္ဘူးဆိုတာနဲ႕ အဲ့ဒီ neighbouring node level ကို ဆင္းျပီး ေနာက္ထပ္ neighbouring nodes ေတြ ရွိမရွိ ထပ္စစ္ပါတယ္။ ေနာက္ဆံုး h ဆိုတဲ့ အေျဖကို ေတြ႕တာနဲ႕ ဒီ process ကို ရပ္လိုက္ပါတယ္။ ဒီရဲ႕ algorithms ကို ေအာက္ကပံုအတိုင္း 8 puzzle problem solver ေလး BFS search algorithms အသံုးျပဳျပီး python နဲ႕ program ေလးေရးထားပါတယ္။code ကိုေတာ့ ေအာက္ပါ link မွာ ရယူေလ့လာနိုင္ပါတယ္။
 
 references
